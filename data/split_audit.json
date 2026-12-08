@@ -1,0 +1,63 @@
+{
+  "seed": 42,
+  "zero_overlap_holdout_vs_dev": true,
+  "zero_overlap_outer_folds": true,
+  "zero_overlap_inner_folds": true,
+  "n_total": 1500,
+  "n_holdout": 151,
+  "n_dev": 1349,
+  "per_fold_kl": {
+    "0": {
+      "event_type": 7e-05,
+      "weather": 0.011309,
+      "lighting": 0.003362,
+      "scene": 0.013705
+    },
+    "1": {
+      "event_type": 2.2e-05,
+      "weather": 0.027887,
+      "lighting": 0.017136,
+      "scene": 0.017839
+    },
+    "2": {
+      "event_type": 0.000159,
+      "weather": 0.014541,
+      "lighting": 0.007198,
+      "scene": 0.013336
+    },
+    "3": {
+      "event_type": 0.00032,
+      "weather": 0.018887,
+      "lighting": 0.003045,
+      "scene": 0.016661
+    },
+    "4": {
+      "event_type": 0.000714,
+      "weather": 0.031125,
+      "lighting": 0.001005,
+      "scene": 0.014226
+    }
+  },
+  "max_kl_divergence": 0.031125,
+  "mean_kl_divergence": 0.010627,
+  "causal_truncation": {
+    "delta_tte_500ms": {
+      "delta_tte_s": 0.5,
+      "mean_cutoff_s": 18.602,
+      "min_cutoff_s": 2.532,
+      "max_cutoff_s": 56.3
+    },
+    "delta_tte_1000ms": {
+      "delta_tte_s": 1.0,
+      "mean_cutoff_s": 18.102,
+      "min_cutoff_s": 2.032,
+      "max_cutoff_s": 55.8
+    },
+    "delta_tte_1500ms": {
+      "delta_tte_s": 1.5,
+      "mean_cutoff_s": 17.602,
+      "min_cutoff_s": 1.532,
+      "max_cutoff_s": 55.3
+    }
+  }
+}

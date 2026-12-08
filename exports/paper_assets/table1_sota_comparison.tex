@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{5-Fold Zero-Leakage SOTA Comparison on Nexar ($n=1,500$, Paired McNemar Test vs. DriveTwin-3D).}
+\label{tab:sota}
+\begin{tabular}{lccccccc}
+\toprule
+Method & Acc (\%) & BalAcc (\%) & ROC-AUC & AP@500ms & mAP & Rec@5\%FAR & McNemar $p$ \\
+\midrule
+DriveTwin-3D & 75.93 & 75.93 & 0.8449 & 0.8342 & 0.7918 & 38.27 & -- \\
+STAGNet-2D & 66.33 & 66.33 & 0.6844 & 0.6709 & 0.6513 & 14.13 & 1.06e-14 \\
+DSTA & 66.93 & 66.93 & 0.7105 & 0.6824 & 0.6629 & 14.00 & 1.37e-13 \\
+UString-GCN & 68.33 & 68.33 & 0.7436 & 0.7183 & 0.6844 & 18.13 & 3.79e-10 \\
+AdaLEA-QRNN & 70.20 & 70.20 & 0.7453 & 0.7061 & 0.6766 & 16.27 & 1.19e-06 \\
+DSA-RNN & 68.33 & 68.33 & 0.7062 & 0.6794 & 0.6724 & 14.27 & 1.14e-10 \\
+\bottomrule
+\end{tabular}
+\end{table}

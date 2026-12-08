@@ -1,0 +1,68 @@
+[
+  {
+    "sample_id": "413",
+    "event_type": "collision_or_nearmiss",
+    "label": 1,
+    "weather": "Cloudy",
+    "lighting": "Normal",
+    "scene": "Urban",
+    "n_frames": 32,
+    "holdout_prob_500ms": 0.9925,
+    "peak_risk": 0.8724
+  },
+  {
+    "sample_id": "333",
+    "event_type": "collision_or_nearmiss",
+    "label": 1,
+    "weather": "Cloudy",
+    "lighting": "Normal",
+    "scene": "Urban",
+    "n_frames": 32,
+    "holdout_prob_500ms": 0.9837,
+    "peak_risk": 0.9106
+  },
+  {
+    "sample_id": "311",
+    "event_type": "collision_or_nearmiss",
+    "label": 1,
+    "weather": "Cloudy",
+    "lighting": "Twilight",
+    "scene": "Urban",
+    "n_frames": 32,
+    "holdout_prob_500ms": 0.9734,
+    "peak_risk": 0.9352
+  },
+  {
+    "sample_id": "1510",
+    "event_type": "normal",
+    "label": 0,
+    "weather": "Cloudy",
+    "lighting": "Normal",
+    "scene": "Rural",
+    "n_frames": 32,
+    "holdout_prob_500ms": 0.0088,
+    "peak_risk": 0.0001
+  },
+  {
+    "sample_id": "2017",
+    "event_type": "normal",
+    "label": 0,
+    "weather": "Clear",
+    "lighting": "Normal",
+    "scene": "Highway",
+    "n_frames": 32,
+    "holdout_prob_500ms": 0.0179,
+    "peak_risk": 0.0014
+  },
+  {
+    "sample_id": "1431",
+    "event_type": "normal",
+    "label": 0,
+    "weather": "Clear",
+    "lighting": "Normal",
+    "scene": "Highway",
+    "n_frames": 32,
+    "holdout_prob_500ms": 0.0192,
+    "peak_risk": 0.0001
+  }
+]

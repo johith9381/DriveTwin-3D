@@ -1,0 +1,46 @@
+{
+  "dataset": "Nexar Dashcam Collision Prediction (labeled training corpus only; public/private test labels withheld)",
+  "primary_task": "collision_or_nearmiss (1) vs normal (0)",
+  "secondary_task_note": "Official Nexar train metadata merges collisions and near-misses under positive=1 without an official sub-label. As an auxiliary metadata subset only, alert_lead_s <= 1.0s (immediate impact cue) vs normal is analyzed separately and explicitly labeled as metadata-derived.",
+  "total_videos": 1500,
+  "class_counts": {
+    "0": 750,
+    "1": 750
+  },
+  "event_type_counts": {
+    "collision_or_nearmiss": 750,
+    "normal": 750
+  },
+  "weather_counts": {
+    "Clear": 919,
+    "Cloudy": 495,
+    "Rain": 83,
+    "Unknown": 2,
+    "Snow": 1
+  },
+  "lighting_counts": {
+    "Normal": 1355,
+    "Twilight": 88,
+    "Dark": 47,
+    "Bright": 10
+  },
+  "scene_counts": {
+    "Urban": 784,
+    "Highway": 379,
+    "Sub-urban": 271,
+    "Other": 34,
+    "Rural": 18,
+    "Industrial": 13,
+    "Nature": 1
+  },
+  "positive_duration_summary_s": {
+    "mean": 38.377,
+    "min": 14.0,
+    "max": 60.0
+  },
+  "negative_duration_summary_s": {
+    "mean": 37.105,
+    "min": 15.0,
+    "max": 60.0
+  }
+}

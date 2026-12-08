@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Controlled Ablation Study at $\Delta\text{TTE}=500\text{ms}$ ($n=1,500$ Pooled Test).}
+\label{tab:ablation}
+\begin{tabular}{lccccc}
+\toprule
+Variant & Acc (\%) & BalAcc (\%) & ROC-AUC & PR-AUC & ECE \\
+\midrule
+DriveTwin-3D & 75.93 & 75.93 & 0.8449 & 0.8342 & 0.0286 \\
+NoPhysics & 69.80 & 69.80 & 0.7730 & 0.7566 & 0.1462 \\
+NoGATv2 & 71.47 & 71.47 & 0.7861 & 0.7593 & 0.1510 \\
+NoMultiHorizon & 75.67 & 75.67 & 0.8456 & 0.8336 & 0.0248 \\
+NoTempScale & 76.47 & 76.47 & 0.8450 & 0.8343 & 0.0207 \\
+\bottomrule
+\end{tabular}
+\end{table}

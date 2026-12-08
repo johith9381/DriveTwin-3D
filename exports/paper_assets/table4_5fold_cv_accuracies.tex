@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Per-Fold 5-Fold CV Train vs. Inner-Val vs. Held-Out Test Performance (500ms).}
+\label{tab:folds}
+\begin{tabular}{lccccc}
+\toprule
+Split / Fold & Train Acc (\%) & Val Acc (\%) & Test Acc (\%) & Test BalAcc (\%) & Test ROC-AUC \\
+\midrule
+Fold 0 & 81.35 & 79.44 & 71.76 & 71.74 & 0.8220 \\
+Fold 1 & 83.53 & 80.56 & 77.00 & 77.00 & 0.8489 \\
+Fold 2 & 96.37 & 81.67 & 76.33 & 76.37 & 0.8621 \\
+Fold 3 & 95.10 & 78.33 & 80.67 & 80.67 & 0.8738 \\
+Fold 4 & 95.49 & 80.11 & 73.91 & 73.91 & 0.8246 \\
+Mean $\pm$ SD & -- & -- & 75.94 $\pm$ 3.01 & 75.94 $\pm$ 3.01 & 0.8463 $\pm$ 0.0204 \\
+\bottomrule
+\end{tabular}
+\end{table}

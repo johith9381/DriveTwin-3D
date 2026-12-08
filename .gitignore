@@ -1,0 +1,29 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+catboost_info/
+
+# Local Toolchains & Frontend Dependencies
+.tools/
+frontend/node_modules/
+frontend/dist/
+
+# Large Binary Weights & Raw Video Caches
+data/nexar/videos/
+data/nexar/raw/
+data/cache/
+data/demo_clips/media/
+*.mp4
+*.npz
+*.pt
+!checkpoints/*.pt
+*.zip
+*.tar.gz
+
+# OS & Logs
+.DS_Store
+*.log

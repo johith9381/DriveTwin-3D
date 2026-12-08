@@ -1,0 +1,4335 @@
+{
+  "sample_id": "427",
+  "dataset": "Nexar Dashcam (Sealed Holdout)",
+  "event_type": "collision_or_nearmiss",
+  "label": 1,
+  "weather": "Clear",
+  "lighting": "Normal",
+  "scene": "Urban",
+  "time_of_event": 18.56,
+  "holdout_prob_500ms": 0.0,
+  "frames": [
+    {
+      "t_idx": 0,
+      "timestamp_s": 12.046,
+      "tta_gt_s": 6.514,
+      "tta_pred_s": 3.5,
+      "min_depth_z_m": 55.22,
+      "max_closing_v_mps": 0.0,
+      "flow_divergence": 0.0,
+      "risk_drivetwin": 0.0012,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_00.jpg",
+      "depth_url": "/api/demo-media/427/d_00.jpg",
+      "agents": [
+        {
+          "track_id": 1,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.4,
+          "bbox_norm": [
+            0.8583,
+            0.4877,
+            0.1173,
+            0.0902
+          ],
+          "z_m": 55.22,
+          "x_m": 21.5,
+          "v_rel": 0.0,
+          "v_lat": 0.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.533,
+          "traj_2s": [
+            {
+              "dx": 0.16,
+              "dz": -0.15
+            },
+            {
+              "dx": 0.33,
+              "dz": -0.3
+            },
+            {
+              "dx": 0.49,
+              "dz": -0.45
+            },
+            {
+              "dx": 0.66,
+              "dz": -0.59
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 1,
+      "timestamp_s": 12.277,
+      "tta_gt_s": 6.283,
+      "tta_pred_s": 3.5,
+      "min_depth_z_m": 23.63,
+      "max_closing_v_mps": 35.0,
+      "flow_divergence": 1.1622,
+      "risk_drivetwin": 0.0006,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_01.jpg",
+      "depth_url": "/api/demo-media/427/d_01.jpg",
+      "agents": [
+        {
+          "track_id": 1,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.566,
+          "bbox_norm": [
+            0.8666,
+            0.4847,
+            0.1107,
+            0.0796
+          ],
+          "z_m": 46.17,
+          "x_m": 18.4,
+          "v_rel": 35.0,
+          "v_lat": -13.45,
+          "inv_ttc": 0.758,
+          "gatv2_ego_weight": 0.1877,
+          "traj_2s": [
+            {
+              "dx": 0.16,
+              "dz": -0.18
+            },
+            {
+              "dx": 0.32,
+              "dz": -0.36
+            },
+            {
+              "dx": 0.47,
+              "dz": -0.54
+            },
+            {
+              "dx": 0.63,
+              "dz": -0.72
+            }
+          ]
+        },
+        {
+          "track_id": 2,
+          "cls_name": "person",
+          "ui_group": "Pedestrian",
+          "color": "#FF3B30",
+          "conf": 0.441,
+          "bbox_norm": [
+            0.9625,
+            0.5155,
+            0.0453,
+            0.1813
+          ],
+          "z_m": 23.63,
+          "x_m": 11.88,
+          "v_rel": 0.0,
+          "v_lat": 0.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.1662,
+          "traj_2s": [
+            {
+              "dx": 0.13,
+              "dz": -0.22
+            },
+            {
+              "dx": 0.26,
+              "dz": -0.43
+            },
+            {
+              "dx": 0.39,
+              "dz": -0.65
+            },
+            {
+              "dx": 0.52,
+              "dz": -0.86
+            }
+          ]
+        },
+        {
+          "track_id": 3,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.344,
+          "bbox_norm": [
+            0.4001,
+            0.5053,
+            0.053,
+            0.0808
+          ],
+          "z_m": 75.0,
+          "x_m": -8.14,
+          "v_rel": 0.0,
+          "v_lat": 0.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.2435,
+          "traj_2s": [
+            {
+              "dx": 0.04,
+              "dz": -0.19
+            },
+            {
+              "dx": 0.07,
+              "dz": -0.39
+            },
+            {
+              "dx": 0.11,
+              "dz": -0.58
+            },
+            {
+              "dx": 0.14,
+              "dz": -0.78
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 2,
+      "timestamp_s": 12.541,
+      "tta_gt_s": 6.019,
+      "tta_pred_s": 3.5,
+      "min_depth_z_m": 30.01,
+      "max_closing_v_mps": 2.48,
+      "flow_divergence": 1.5887,
+      "risk_drivetwin": 0.0005,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_02.jpg",
+      "depth_url": "/api/demo-media/427/d_02.jpg",
+      "agents": [
+        {
+          "track_id": 1,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.654,
+          "bbox_norm": [
+            0.8874,
+            0.4848,
+            0.1227,
+            0.0762
+          ],
+          "z_m": 45.51,
+          "x_m": 19.16,
+          "v_rel": 2.48,
+          "v_lat": 2.91,
+          "inv_ttc": 0.055,
+          "gatv2_ego_weight": 0.2928,
+          "traj_2s": [
+            {
+              "dx": 0.14,
+              "dz": -0.18
+            },
+            {
+              "dx": 0.28,
+              "dz": -0.36
+            },
+            {
+              "dx": 0.43,
+              "dz": -0.55
+            },
+            {
+              "dx": 0.57,
+              "dz": -0.73
+            }
+          ]
+        },
+        {
+          "track_id": 4,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.271,
+          "bbox_norm": [
+            0.0718,
+            0.5668,
+            0.0673,
+            0.0825
+          ],
+          "z_m": 30.01,
+          "x_m": -13.97,
+          "v_rel": 0.0,
+          "v_lat": 0.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.4426,
+          "traj_2s": [
+            {
+              "dx": 0.01,
+              "dz": -0.23
+            },
+            {
+              "dx": 0.01,
+              "dz": -0.46
+            },
+            {
+              "dx": 0.02,
+              "dz": -0.69
+            },
+            {
+              "dx": 0.03,
+              "dz": -0.91
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 3,
+      "timestamp_s": 12.805,
+      "tta_gt_s": 5.755,
+      "tta_pred_s": 3.5,
+      "min_depth_z_m": 28.65,
+      "max_closing_v_mps": 14.78,
+      "flow_divergence": 1.4804,
+      "risk_drivetwin": 0.0006,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_03.jpg",
+      "depth_url": "/api/demo-media/427/d_03.jpg",
+      "agents": [
+        {
+          "track_id": 1,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.537,
+          "bbox_norm": [
+            0.905,
+            0.4838,
+            0.1201,
+            0.0803
+          ],
+          "z_m": 41.61,
+          "x_m": 18.32,
+          "v_rel": 14.78,
+          "v_lat": -3.21,
+          "inv_ttc": 0.355,
+          "gatv2_ego_weight": 0.2429,
+          "traj_2s": [
+            {
+              "dx": 0.03,
+              "dz": -0.25
+            },
+            {
+              "dx": 0.05,
+              "dz": -0.49
+            },
+            {
+              "dx": 0.08,
+              "dz": -0.74
+            },
+            {
+              "dx": 0.1,
+              "dz": -0.99
+            }
+          ]
+        },
+        {
+          "track_id": 4,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.33,
+          "bbox_norm": [
+            0.04,
+            0.5742,
+            0.0749,
+            0.0934
+          ],
+          "z_m": 28.65,
+          "x_m": -14.33,
+          "v_rel": 5.14,
+          "v_lat": -1.36,
+          "inv_ttc": 0.18,
+          "gatv2_ego_weight": 0.1596,
+          "traj_2s": [
+            {
+              "dx": 0.15,
+              "dz": -0.18
+            },
+            {
+              "dx": 0.29,
+              "dz": -0.36
+            },
+            {
+              "dx": 0.44,
+              "dz": -0.54
+            },
+            {
+              "dx": 0.58,
+              "dz": -0.71
+            }
+          ]
+        },
+        {
+          "track_id": 4,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.284,
+          "bbox_norm": [
+            0.1057,
+            0.5314,
+            0.0768,
+            0.0756
+          ],
+          "z_m": 48.05,
+          "x_m": -20.6,
+          "v_rel": -25.0,
+          "v_lat": -20.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.2192,
+          "traj_2s": [
+            {
+              "dx": -0.03,
+              "dz": -0.2
+            },
+            {
+              "dx": -0.06,
+              "dz": -0.39
+            },
+            {
+              "dx": -0.09,
+              "dz": -0.59
+            },
+            {
+              "dx": -0.12,
+              "dz": -0.79
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 4,
+      "timestamp_s": 13.036,
+      "tta_gt_s": 5.524,
+      "tta_pred_s": 3.5,
+      "min_depth_z_m": 22.82,
+      "max_closing_v_mps": 35.0,
+      "flow_divergence": 1.367,
+      "risk_drivetwin": 0.0012,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_04.jpg",
+      "depth_url": "/api/demo-media/427/d_04.jpg",
+      "agents": [
+        {
+          "track_id": 4,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.599,
+          "bbox_norm": [
+            0.2717,
+            0.5493,
+            0.1811,
+            0.2107
+          ],
+          "z_m": 22.82,
+          "x_m": -5.66,
+          "v_rel": 35.0,
+          "v_lat": 20.0,
+          "inv_ttc": 1.534,
+          "gatv2_ego_weight": 0.2364,
+          "traj_2s": [
+            {
+              "dx": -0.02,
+              "dz": -0.16
+            },
+            {
+              "dx": -0.04,
+              "dz": -0.32
+            },
+            {
+              "dx": -0.06,
+              "dz": -0.49
+            },
+            {
+              "dx": -0.08,
+              "dz": -0.65
+            }
+          ]
+        },
+        {
+          "track_id": 1,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.561,
+          "bbox_norm": [
+            0.9228,
+            0.4841,
+            0.1245,
+            0.0891
+          ],
+          "z_m": 40.26,
+          "x_m": 18.5,
+          "v_rel": 5.85,
+          "v_lat": 0.81,
+          "inv_ttc": 0.145,
+          "gatv2_ego_weight": 0.1961,
+          "traj_2s": [
+            {
+              "dx": 0.09,
+              "dz": -0.14
+            },
+            {
+              "dx": 0.18,
+              "dz": -0.29
+            },
+            {
+              "dx": 0.27,
+              "dz": -0.43
+            },
+            {
+              "dx": 0.37,
+              "dz": -0.58
+            }
+          ]
+        },
+        {
+          "track_id": 4,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.604,
+          "bbox_norm": [
+            0.0286,
+            0.5746,
+            0.0559,
+            0.1032
+          ],
+          "z_m": 25.95,
+          "x_m": -13.3,
+          "v_rel": 11.68,
+          "v_lat": 4.45,
+          "inv_ttc": 0.45,
+          "gatv2_ego_weight": 0.2537,
+          "traj_2s": [
+            {
+              "dx": 0.03,
+              "dz": -0.19
+            },
+            {
+              "dx": 0.06,
+              "dz": -0.39
+            },
+            {
+              "dx": 0.09,
+              "dz": -0.58
+            },
+            {
+              "dx": 0.11,
+              "dz": -0.78
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 5,
+      "timestamp_s": 13.3,
+      "tta_gt_s": 5.26,
+      "tta_pred_s": 3.49,
+      "min_depth_z_m": 34.0,
+      "max_closing_v_mps": 23.71,
+      "flow_divergence": 1.6994,
+      "risk_drivetwin": 0.0018,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_05.jpg",
+      "depth_url": "/api/demo-media/427/d_05.jpg",
+      "agents": [
+        {
+          "track_id": 1,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.717,
+          "bbox_norm": [
+            0.94,
+            0.4966,
+            0.1184,
+            0.105
+          ],
+          "z_m": 34.0,
+          "x_m": 16.26,
+          "v_rel": 23.71,
+          "v_lat": -8.49,
+          "inv_ttc": 0.697,
+          "gatv2_ego_weight": 0.5569,
+          "traj_2s": [
+            {
+              "dx": 0.06,
+              "dz": -0.11
+            },
+            {
+              "dx": 0.13,
+              "dz": -0.21
+            },
+            {
+              "dx": 0.19,
+              "dz": -0.32
+            },
+            {
+              "dx": 0.25,
+              "dz": -0.42
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 6,
+      "timestamp_s": 13.531,
+      "tta_gt_s": 5.029,
+      "tta_pred_s": 3.49,
+      "min_depth_z_m": 13.92,
+      "max_closing_v_mps": 18.47,
+      "flow_divergence": 1.8218,
+      "risk_drivetwin": 0.0023,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_06.jpg",
+      "depth_url": "/api/demo-media/427/d_06.jpg",
+      "agents": [
+        {
+          "track_id": 5,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.48,
+          "bbox_norm": [
+            0.0842,
+            0.5573,
+            0.1674,
+            0.2263
+          ],
+          "z_m": 13.92,
+          "x_m": -6.29,
+          "v_rel": 0.0,
+          "v_lat": 0.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.395,
+          "traj_2s": [
+            {
+              "dx": 0.06,
+              "dz": -0.17
+            },
+            {
+              "dx": 0.12,
+              "dz": -0.34
+            },
+            {
+              "dx": 0.18,
+              "dz": -0.5
+            },
+            {
+              "dx": 0.25,
+              "dz": -0.67
+            }
+          ]
+        },
+        {
+          "track_id": 1,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.723,
+          "bbox_norm": [
+            0.9524,
+            0.5017,
+            0.0941,
+            0.1056
+          ],
+          "z_m": 29.73,
+          "x_m": 14.62,
+          "v_rel": 18.47,
+          "v_lat": -7.1,
+          "inv_ttc": 0.621,
+          "gatv2_ego_weight": 0.3272,
+          "traj_2s": [
+            {
+              "dx": 0.14,
+              "dz": -0.14
+            },
+            {
+              "dx": 0.27,
+              "dz": -0.28
+            },
+            {
+              "dx": 0.41,
+              "dz": -0.42
+            },
+            {
+              "dx": 0.55,
+              "dz": -0.56
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 7,
+      "timestamp_s": 13.795,
+      "tta_gt_s": 4.765,
+      "tta_pred_s": 3.49,
+      "min_depth_z_m": 24.58,
+      "max_closing_v_mps": 19.52,
+      "flow_divergence": 1.6733,
+      "risk_drivetwin": 0.0029,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_07.jpg",
+      "depth_url": "/api/demo-media/427/d_07.jpg",
+      "agents": [
+        {
+          "track_id": 5,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.437,
+          "bbox_norm": [
+            0.0353,
+            0.5581,
+            0.0665,
+            0.0893
+          ],
+          "z_m": 25.62,
+          "x_m": -12.94,
+          "v_rel": -25.0,
+          "v_lat": -20.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.3939,
+          "traj_2s": [
+            {
+              "dx": 0.06,
+              "dz": -0.19
+            },
+            {
+              "dx": 0.12,
+              "dz": -0.38
+            },
+            {
+              "dx": 0.19,
+              "dz": -0.57
+            },
+            {
+              "dx": 0.25,
+              "dz": -0.76
+            }
+          ]
+        },
+        {
+          "track_id": 1,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.289,
+          "bbox_norm": [
+            0.9651,
+            0.5232,
+            0.0685,
+            0.1029
+          ],
+          "z_m": 24.58,
+          "x_m": 12.42,
+          "v_rel": 19.52,
+          "v_lat": -8.32,
+          "inv_ttc": 0.794,
+          "gatv2_ego_weight": 0.3125,
+          "traj_2s": [
+            {
+              "dx": 0.14,
+              "dz": -0.15
+            },
+            {
+              "dx": 0.29,
+              "dz": -0.29
+            },
+            {
+              "dx": 0.43,
+              "dz": -0.44
+            },
+            {
+              "dx": 0.57,
+              "dz": -0.58
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 8,
+      "timestamp_s": 14.059,
+      "tta_gt_s": 4.501,
+      "tta_pred_s": 3.49,
+      "min_depth_z_m": 85.0,
+      "max_closing_v_mps": 0.0,
+      "flow_divergence": 1.6278,
+      "risk_drivetwin": 0.0037,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_08.jpg",
+      "depth_url": "/api/demo-media/427/d_08.jpg",
+      "agents": [
+        {
+          "track_id": 6,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.223,
+          "bbox_norm": [
+            0.5606,
+            0.533,
+            0.0666,
+            0.0541
+          ],
+          "z_m": 85.0,
+          "x_m": 5.6,
+          "v_rel": 0.0,
+          "v_lat": 0.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.532,
+          "traj_2s": [
+            {
+              "dx": 0.1,
+              "dz": -0.16
+            },
+            {
+              "dx": 0.21,
+              "dz": -0.32
+            },
+            {
+              "dx": 0.31,
+              "dz": -0.48
+            },
+            {
+              "dx": 0.42,
+              "dz": -0.64
+            }
+          ]
+        },
+        {
+          "track_id": 1,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.23,
+          "bbox_norm": [
+            0.9841,
+            0.5456,
+            0.0305,
+            0.0828
+          ],
+          "z_m": 85.0,
+          "x_m": 44.73,
+          "v_rel": -25.0,
+          "v_lat": 20.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.0,
+          "traj_2s": [
+            {
+              "dx": 0.07,
+              "dz": -0.13
+            },
+            {
+              "dx": 0.13,
+              "dz": -0.26
+            },
+            {
+              "dx": 0.2,
+              "dz": -0.39
+            },
+            {
+              "dx": 0.27,
+              "dz": -0.51
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 9,
+      "timestamp_s": 14.29,
+      "tta_gt_s": 4.27,
+      "tta_pred_s": 3.49,
+      "min_depth_z_m": 48.0,
+      "max_closing_v_mps": 0.0,
+      "flow_divergence": 1.5131,
+      "risk_drivetwin": 0.0034,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_09.jpg",
+      "depth_url": "/api/demo-media/427/d_09.jpg",
+      "agents": []
+    },
+    {
+      "t_idx": 10,
+      "timestamp_s": 14.554,
+      "tta_gt_s": 4.006,
+      "tta_pred_s": 3.49,
+      "min_depth_z_m": 41.8,
+      "max_closing_v_mps": 0.0,
+      "flow_divergence": 1.9716,
+      "risk_drivetwin": 0.0041,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_10.jpg",
+      "depth_url": "/api/demo-media/427/d_10.jpg",
+      "agents": [
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.476,
+          "bbox_norm": [
+            0.2243,
+            0.5454,
+            0.1334,
+            0.123
+          ],
+          "z_m": 41.8,
+          "x_m": -12.53,
+          "v_rel": 0.0,
+          "v_lat": 0.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.5981,
+          "traj_2s": [
+            {
+              "dx": 0.07,
+              "dz": -0.14
+            },
+            {
+              "dx": 0.14,
+              "dz": -0.29
+            },
+            {
+              "dx": 0.21,
+              "dz": -0.43
+            },
+            {
+              "dx": 0.28,
+              "dz": -0.57
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 11,
+      "timestamp_s": 14.785,
+      "tta_gt_s": 3.775,
+      "tta_pred_s": 3.48,
+      "min_depth_z_m": 32.62,
+      "max_closing_v_mps": 35.0,
+      "flow_divergence": 1.7853,
+      "risk_drivetwin": 0.0052,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_11.jpg",
+      "depth_url": "/api/demo-media/427/d_11.jpg",
+      "agents": [
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.664,
+          "bbox_norm": [
+            0.1992,
+            0.5445,
+            0.1522,
+            0.1385
+          ],
+          "z_m": 32.62,
+          "x_m": -10.66,
+          "v_rel": 35.0,
+          "v_lat": 8.06,
+          "inv_ttc": 1.073,
+          "gatv2_ego_weight": 0.2042,
+          "traj_2s": [
+            {
+              "dx": 0.0,
+              "dz": -0.09
+            },
+            {
+              "dx": 0.0,
+              "dz": -0.18
+            },
+            {
+              "dx": 0.0,
+              "dz": -0.27
+            },
+            {
+              "dx": 0.0,
+              "dz": -0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 12,
+      "timestamp_s": 15.05,
+      "tta_gt_s": 3.51,
+      "tta_pred_s": 3.44,
+      "min_depth_z_m": 28.76,
+      "max_closing_v_mps": 14.63,
+      "flow_divergence": 1.9273,
+      "risk_drivetwin": 0.0171,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_12.jpg",
+      "depth_url": "/api/demo-media/427/d_12.jpg",
+      "agents": [
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.356,
+          "bbox_norm": [
+            0.1585,
+            0.5641,
+            0.18,
+            0.1538
+          ],
+          "z_m": 29.7,
+          "x_m": -11.02,
+          "v_rel": 11.07,
+          "v_lat": -1.35,
+          "inv_ttc": 0.373,
+          "gatv2_ego_weight": 0.3433,
+          "traj_2s": [
+            {
+              "dx": -0.07,
+              "dz": -0.01
+            },
+            {
+              "dx": -0.15,
+              "dz": -0.02
+            },
+            {
+              "dx": -0.22,
+              "dz": -0.03
+            },
+            {
+              "dx": -0.29,
+              "dz": -0.03
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.242,
+          "bbox_norm": [
+            0.1385,
+            0.5771,
+            0.2212,
+            0.1814
+          ],
+          "z_m": 28.76,
+          "x_m": -11.3,
+          "v_rel": 14.63,
+          "v_lat": -2.41,
+          "inv_ttc": 0.509,
+          "gatv2_ego_weight": 0.2338,
+          "traj_2s": [
+            {
+              "dx": -0.05,
+              "dz": -0.04
+            },
+            {
+              "dx": -0.1,
+              "dz": -0.07
+            },
+            {
+              "dx": -0.15,
+              "dz": -0.11
+            },
+            {
+              "dx": -0.2,
+              "dz": -0.14
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.294,
+          "bbox_norm": [
+            0.2704,
+            0.5278,
+            0.0615,
+            0.0745
+          ],
+          "z_m": 47.82,
+          "x_m": -11.93,
+          "v_rel": -25.0,
+          "v_lat": -4.8,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.2394,
+          "traj_2s": [
+            {
+              "dx": -0.03,
+              "dz": -0.02
+            },
+            {
+              "dx": -0.05,
+              "dz": -0.04
+            },
+            {
+              "dx": -0.08,
+              "dz": -0.06
+            },
+            {
+              "dx": -0.11,
+              "dz": -0.09
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 13,
+      "timestamp_s": 15.281,
+      "tta_gt_s": 3.279,
+      "tta_pred_s": 3.46,
+      "min_depth_z_m": 25.02,
+      "max_closing_v_mps": 30.44,
+      "flow_divergence": 1.9951,
+      "risk_drivetwin": 0.0122,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_13.jpg",
+      "depth_url": "/api/demo-media/427/d_13.jpg",
+      "agents": [
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.595,
+          "bbox_norm": [
+            0.1209,
+            0.577,
+            0.2065,
+            0.183
+          ],
+          "z_m": 25.02,
+          "x_m": -10.31,
+          "v_rel": 16.16,
+          "v_lat": 4.29,
+          "inv_ttc": 0.646,
+          "gatv2_ego_weight": 0.2616,
+          "traj_2s": [
+            {
+              "dx": -0.03,
+              "dz": -0.05
+            },
+            {
+              "dx": -0.06,
+              "dz": -0.1
+            },
+            {
+              "dx": -0.09,
+              "dz": -0.15
+            },
+            {
+              "dx": -0.12,
+              "dz": -0.21
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.323,
+          "bbox_norm": [
+            0.2528,
+            0.5333,
+            0.0689,
+            0.089
+          ],
+          "z_m": 40.79,
+          "x_m": -10.96,
+          "v_rel": 30.44,
+          "v_lat": 4.22,
+          "inv_ttc": 0.746,
+          "gatv2_ego_weight": 0.2602,
+          "traj_2s": [
+            {
+              "dx": -0.02,
+              "dz": -0.05
+            },
+            {
+              "dx": -0.05,
+              "dz": -0.11
+            },
+            {
+              "dx": -0.07,
+              "dz": -0.16
+            },
+            {
+              "dx": -0.09,
+              "dz": -0.22
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.326,
+          "bbox_norm": [
+            0.2588,
+            0.5364,
+            0.0539,
+            0.0743
+          ],
+          "z_m": 40.81,
+          "x_m": -10.7,
+          "v_rel": 30.34,
+          "v_lat": 5.33,
+          "inv_ttc": 0.743,
+          "gatv2_ego_weight": 0.2843,
+          "traj_2s": [
+            {
+              "dx": 0.03,
+              "dz": -0.07
+            },
+            {
+              "dx": 0.06,
+              "dz": -0.15
+            },
+            {
+              "dx": 0.09,
+              "dz": -0.22
+            },
+            {
+              "dx": 0.11,
+              "dz": -0.29
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 14,
+      "timestamp_s": 15.545,
+      "tta_gt_s": 3.015,
+      "tta_pred_s": 3.46,
+      "min_depth_z_m": 19.0,
+      "max_closing_v_mps": 29.04,
+      "flow_divergence": 2.2899,
+      "risk_drivetwin": 0.012,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_14.jpg",
+      "depth_url": "/api/demo-media/427/d_14.jpg",
+      "agents": [
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.589,
+          "bbox_norm": [
+            0.0925,
+            0.5931,
+            0.1842,
+            0.209
+          ],
+          "z_m": 19.0,
+          "x_m": -8.41,
+          "v_rel": 22.83,
+          "v_lat": 7.18,
+          "inv_ttc": 1.202,
+          "gatv2_ego_weight": 0.2074,
+          "traj_2s": [
+            {
+              "dx": 0.01,
+              "dz": -0.1
+            },
+            {
+              "dx": 0.01,
+              "dz": -0.2
+            },
+            {
+              "dx": 0.02,
+              "dz": -0.3
+            },
+            {
+              "dx": 0.03,
+              "dz": -0.4
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.488,
+          "bbox_norm": [
+            0.2196,
+            0.5364,
+            0.0905,
+            0.1029
+          ],
+          "z_m": 33.12,
+          "x_m": -10.1,
+          "v_rel": 29.04,
+          "v_lat": 3.26,
+          "inv_ttc": 0.877,
+          "gatv2_ego_weight": 0.2472,
+          "traj_2s": [
+            {
+              "dx": -0.0,
+              "dz": -0.09
+            },
+            {
+              "dx": -0.01,
+              "dz": -0.17
+            },
+            {
+              "dx": -0.01,
+              "dz": -0.26
+            },
+            {
+              "dx": -0.02,
+              "dz": -0.34
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.256,
+          "bbox_norm": [
+            0.2777,
+            0.5255,
+            0.0336,
+            0.0546
+          ],
+          "z_m": 48.99,
+          "x_m": -11.84,
+          "v_rel": -25.0,
+          "v_lat": -4.31,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.1907,
+          "traj_2s": [
+            {
+              "dx": 0.0,
+              "dz": -0.05
+            },
+            {
+              "dx": 0.0,
+              "dz": -0.09
+            },
+            {
+              "dx": 0.0,
+              "dz": -0.14
+            },
+            {
+              "dx": 0.0,
+              "dz": -0.19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 15,
+      "timestamp_s": 15.809,
+      "tta_gt_s": 2.751,
+      "tta_pred_s": 3.44,
+      "min_depth_z_m": 15.55,
+      "max_closing_v_mps": 24.97,
+      "flow_divergence": 2.5088,
+      "risk_drivetwin": 0.0164,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_15.jpg",
+      "depth_url": "/api/demo-media/427/d_15.jpg",
+      "agents": [
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.737,
+          "bbox_norm": [
+            0.0694,
+            0.5918,
+            0.138,
+            0.1862
+          ],
+          "z_m": 15.55,
+          "x_m": -7.28,
+          "v_rel": 13.05,
+          "v_lat": 4.3,
+          "inv_ttc": 0.84,
+          "gatv2_ego_weight": 0.1665,
+          "traj_2s": [
+            {
+              "dx": 0.04,
+              "dz": -0.09
+            },
+            {
+              "dx": 0.08,
+              "dz": -0.17
+            },
+            {
+              "dx": 0.11,
+              "dz": -0.26
+            },
+            {
+              "dx": 0.15,
+              "dz": -0.35
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.729,
+          "bbox_norm": [
+            0.1869,
+            0.5402,
+            0.1108,
+            0.1311
+          ],
+          "z_m": 27.27,
+          "x_m": -9.28,
+          "v_rel": 22.19,
+          "v_lat": 3.1,
+          "inv_ttc": 0.814,
+          "gatv2_ego_weight": 0.161,
+          "traj_2s": [
+            {
+              "dx": -0.03,
+              "dz": -0.03
+            },
+            {
+              "dx": -0.06,
+              "dz": -0.05
+            },
+            {
+              "dx": -0.09,
+              "dz": -0.08
+            },
+            {
+              "dx": -0.12,
+              "dz": -0.11
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.402,
+          "bbox_norm": [
+            0.2751,
+            0.5106,
+            0.0728,
+            0.0765
+          ],
+          "z_m": 42.39,
+          "x_m": -10.36,
+          "v_rel": 24.97,
+          "v_lat": 5.58,
+          "inv_ttc": 0.589,
+          "gatv2_ego_weight": 0.1886,
+          "traj_2s": [
+            {
+              "dx": -0.06,
+              "dz": -0.03
+            },
+            {
+              "dx": -0.13,
+              "dz": -0.07
+            },
+            {
+              "dx": -0.19,
+              "dz": -0.1
+            },
+            {
+              "dx": -0.25,
+              "dz": -0.14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 16,
+      "timestamp_s": 16.04,
+      "tta_gt_s": 2.52,
+      "tta_pred_s": 3.42,
+      "min_depth_z_m": 13.81,
+      "max_closing_v_mps": 29.23,
+      "flow_divergence": 2.5278,
+      "risk_drivetwin": 0.023,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_16.jpg",
+      "depth_url": "/api/demo-media/427/d_16.jpg",
+      "agents": [
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.81,
+          "bbox_norm": [
+            0.1548,
+            0.5576,
+            0.1333,
+            0.1568
+          ],
+          "z_m": 24.91,
+          "x_m": -9.35,
+          "v_rel": 10.19,
+          "v_lat": -0.3,
+          "inv_ttc": 0.409,
+          "gatv2_ego_weight": 0.21,
+          "traj_2s": [
+            {
+              "dx": -0.01,
+              "dz": -0.04
+            },
+            {
+              "dx": -0.01,
+              "dz": -0.07
+            },
+            {
+              "dx": -0.02,
+              "dz": -0.11
+            },
+            {
+              "dx": -0.02,
+              "dz": -0.14
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.315,
+          "bbox_norm": [
+            0.0502,
+            0.5914,
+            0.1,
+            0.1619
+          ],
+          "z_m": 13.81,
+          "x_m": -6.75,
+          "v_rel": 7.53,
+          "v_lat": 2.27,
+          "inv_ttc": 0.545,
+          "gatv2_ego_weight": 0.2131,
+          "traj_2s": [
+            {
+              "dx": -0.05,
+              "dz": -0.02
+            },
+            {
+              "dx": -0.1,
+              "dz": -0.04
+            },
+            {
+              "dx": -0.15,
+              "dz": -0.06
+            },
+            {
+              "dx": -0.2,
+              "dz": -0.08
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.431,
+          "bbox_norm": [
+            0.261,
+            0.5188,
+            0.0812,
+            0.0893
+          ],
+          "z_m": 40.0,
+          "x_m": -10.39,
+          "v_rel": 10.36,
+          "v_lat": -0.12,
+          "inv_ttc": 0.259,
+          "gatv2_ego_weight": 0.1969,
+          "traj_2s": [
+            {
+              "dx": 0.07,
+              "dz": -0.11
+            },
+            {
+              "dx": 0.15,
+              "dz": -0.22
+            },
+            {
+              "dx": 0.22,
+              "dz": -0.32
+            },
+            {
+              "dx": 0.29,
+              "dz": -0.43
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.34,
+          "bbox_norm": [
+            0.2441,
+            0.5257,
+            0.0494,
+            0.0764
+          ],
+          "z_m": 35.64,
+          "x_m": -9.92,
+          "v_rel": 29.23,
+          "v_lat": 1.95,
+          "inv_ttc": 0.82,
+          "gatv2_ego_weight": 0.2385,
+          "traj_2s": [
+            {
+              "dx": -0.04,
+              "dz": -0.03
+            },
+            {
+              "dx": -0.08,
+              "dz": -0.06
+            },
+            {
+              "dx": -0.11,
+              "dz": -0.09
+            },
+            {
+              "dx": -0.15,
+              "dz": -0.12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 17,
+      "timestamp_s": 16.304,
+      "tta_gt_s": 2.256,
+      "tta_pred_s": 3.43,
+      "min_depth_z_m": 20.63,
+      "max_closing_v_mps": 29.65,
+      "flow_divergence": 2.57,
+      "risk_drivetwin": 0.0194,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_17.jpg",
+      "depth_url": "/api/demo-media/427/d_17.jpg",
+      "agents": [
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.828,
+          "bbox_norm": [
+            0.1272,
+            0.572,
+            0.1709,
+            0.1669
+          ],
+          "z_m": 20.63,
+          "x_m": -8.36,
+          "v_rel": 16.22,
+          "v_lat": 3.74,
+          "inv_ttc": 0.786,
+          "gatv2_ego_weight": 0.1723,
+          "traj_2s": [
+            {
+              "dx": -0.01,
+              "dz": -0.05
+            },
+            {
+              "dx": -0.02,
+              "dz": -0.1
+            },
+            {
+              "dx": -0.02,
+              "dz": -0.15
+            },
+            {
+              "dx": -0.03,
+              "dz": -0.2
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.504,
+          "bbox_norm": [
+            0.259,
+            0.524,
+            0.0998,
+            0.1083
+          ],
+          "z_m": 32.92,
+          "x_m": -8.62,
+          "v_rel": 26.82,
+          "v_lat": 6.71,
+          "inv_ttc": 0.815,
+          "gatv2_ego_weight": 0.168,
+          "traj_2s": [
+            {
+              "dx": -0.03,
+              "dz": -0.07
+            },
+            {
+              "dx": -0.07,
+              "dz": -0.14
+            },
+            {
+              "dx": -0.1,
+              "dz": -0.21
+            },
+            {
+              "dx": -0.13,
+              "dz": -0.28
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.23,
+          "bbox_norm": [
+            0.2347,
+            0.5406,
+            0.0476,
+            0.0713
+          ],
+          "z_m": 27.81,
+          "x_m": -8.02,
+          "v_rel": 29.65,
+          "v_lat": 7.18,
+          "inv_ttc": 1.066,
+          "gatv2_ego_weight": 0.1628,
+          "traj_2s": [
+            {
+              "dx": -0.02,
+              "dz": -0.06
+            },
+            {
+              "dx": -0.04,
+              "dz": -0.12
+            },
+            {
+              "dx": -0.06,
+              "dz": -0.18
+            },
+            {
+              "dx": -0.08,
+              "dz": -0.24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 18,
+      "timestamp_s": 16.535,
+      "tta_gt_s": 2.025,
+      "tta_pred_s": 3.41,
+      "min_depth_z_m": 21.15,
+      "max_closing_v_mps": 2.3,
+      "flow_divergence": 2.9644,
+      "risk_drivetwin": 0.0258,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_18.jpg",
+      "depth_url": "/api/demo-media/427/d_18.jpg",
+      "agents": [
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.801,
+          "bbox_norm": [
+            0.1095,
+            0.5842,
+            0.219,
+            0.1891
+          ],
+          "z_m": 21.15,
+          "x_m": -8.98,
+          "v_rel": -2.26,
+          "v_lat": -2.67,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.3308,
+          "traj_2s": [
+            {
+              "dx": -0.05,
+              "dz": -0.05
+            },
+            {
+              "dx": -0.09,
+              "dz": -0.09
+            },
+            {
+              "dx": -0.14,
+              "dz": -0.14
+            },
+            {
+              "dx": -0.19,
+              "dz": -0.18
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.532,
+          "bbox_norm": [
+            0.2732,
+            0.5387,
+            0.1195,
+            0.1146
+          ],
+          "z_m": 32.39,
+          "x_m": -7.98,
+          "v_rel": 2.3,
+          "v_lat": 2.76,
+          "inv_ttc": 0.071,
+          "gatv2_ego_weight": 0.4248,
+          "traj_2s": [
+            {
+              "dx": -0.05,
+              "dz": -0.07
+            },
+            {
+              "dx": -0.09,
+              "dz": -0.14
+            },
+            {
+              "dx": -0.14,
+              "dz": -0.21
+            },
+            {
+              "dx": -0.18,
+              "dz": -0.28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 19,
+      "timestamp_s": 16.799,
+      "tta_gt_s": 1.761,
+      "tta_pred_s": 3.42,
+      "min_depth_z_m": 17.91,
+      "max_closing_v_mps": 12.28,
+      "flow_divergence": 3.0624,
+      "risk_drivetwin": 0.0217,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_19.jpg",
+      "depth_url": "/api/demo-media/427/d_19.jpg",
+      "agents": [
+        {
+          "track_id": 8,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.269,
+          "bbox_norm": [
+            0.6187,
+            0.6115,
+            0.755,
+            0.2824
+          ],
+          "z_m": 25.28,
+          "x_m": 3.26,
+          "v_rel": 0.0,
+          "v_lat": 0.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.1731,
+          "traj_2s": [
+            {
+              "dx": 0.01,
+              "dz": -0.06
+            },
+            {
+              "dx": 0.02,
+              "dz": -0.13
+            },
+            {
+              "dx": 0.03,
+              "dz": -0.19
+            },
+            {
+              "dx": 0.04,
+              "dz": -0.25
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.844,
+          "bbox_norm": [
+            0.1083,
+            0.5853,
+            0.2166,
+            0.1912
+          ],
+          "z_m": 17.91,
+          "x_m": -7.62,
+          "v_rel": 12.28,
+          "v_lat": 5.12,
+          "inv_ttc": 0.686,
+          "gatv2_ego_weight": 0.2166,
+          "traj_2s": [
+            {
+              "dx": -0.06,
+              "dz": -0.06
+            },
+            {
+              "dx": -0.11,
+              "dz": -0.11
+            },
+            {
+              "dx": -0.17,
+              "dz": -0.17
+            },
+            {
+              "dx": -0.23,
+              "dz": -0.23
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.576,
+          "bbox_norm": [
+            0.2836,
+            0.5417,
+            0.1439,
+            0.1629
+          ],
+          "z_m": 29.27,
+          "x_m": -6.88,
+          "v_rel": 11.82,
+          "v_lat": 4.17,
+          "inv_ttc": 0.404,
+          "gatv2_ego_weight": 0.2351,
+          "traj_2s": [
+            {
+              "dx": 0.01,
+              "dz": -0.1
+            },
+            {
+              "dx": 0.02,
+              "dz": -0.21
+            },
+            {
+              "dx": 0.03,
+              "dz": -0.31
+            },
+            {
+              "dx": 0.05,
+              "dz": -0.41
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 20,
+      "timestamp_s": 17.03,
+      "tta_gt_s": 1.53,
+      "tta_pred_s": 3.4,
+      "min_depth_z_m": 14.22,
+      "max_closing_v_mps": 24.43,
+      "flow_divergence": 3.3299,
+      "risk_drivetwin": 0.0298,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_20.jpg",
+      "depth_url": "/api/demo-media/427/d_20.jpg",
+      "agents": [
+        {
+          "track_id": 8,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.274,
+          "bbox_norm": [
+            0.7916,
+            0.5586,
+            0.3781,
+            0.2111
+          ],
+          "z_m": 27.97,
+          "x_m": 8.87,
+          "v_rel": -11.64,
+          "v_lat": 20.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.1673,
+          "traj_2s": [
+            {
+              "dx": 0.05,
+              "dz": -0.06
+            },
+            {
+              "dx": 0.11,
+              "dz": -0.12
+            },
+            {
+              "dx": 0.16,
+              "dz": -0.19
+            },
+            {
+              "dx": 0.22,
+              "dz": -0.25
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.708,
+          "bbox_norm": [
+            0.0981,
+            0.5841,
+            0.1956,
+            0.1473
+          ],
+          "z_m": 14.22,
+          "x_m": -6.21,
+          "v_rel": 15.97,
+          "v_lat": 6.12,
+          "inv_ttc": 1.123,
+          "gatv2_ego_weight": 0.1917,
+          "traj_2s": [
+            {
+              "dx": -0.0,
+              "dz": -0.05
+            },
+            {
+              "dx": -0.01,
+              "dz": -0.1
+            },
+            {
+              "dx": -0.01,
+              "dz": -0.15
+            },
+            {
+              "dx": -0.01,
+              "dz": -0.21
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.625,
+          "bbox_norm": [
+            0.2832,
+            0.5686,
+            0.1769,
+            0.1578
+          ],
+          "z_m": 23.62,
+          "x_m": -5.57,
+          "v_rel": 24.43,
+          "v_lat": 5.71,
+          "inv_ttc": 1.034,
+          "gatv2_ego_weight": 0.2089,
+          "traj_2s": [
+            {
+              "dx": 0.07,
+              "dz": -0.11
+            },
+            {
+              "dx": 0.15,
+              "dz": -0.22
+            },
+            {
+              "dx": 0.22,
+              "dz": -0.32
+            },
+            {
+              "dx": 0.29,
+              "dz": -0.43
+            }
+          ]
+        },
+        {
+          "track_id": 8,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.247,
+          "bbox_norm": [
+            0.722,
+            0.5262,
+            0.235,
+            0.1541
+          ],
+          "z_m": 27.23,
+          "x_m": 6.57,
+          "v_rel": -8.44,
+          "v_lat": 14.33,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.2775,
+          "traj_2s": [
+            {
+              "dx": -0.06,
+              "dz": -0.02
+            },
+            {
+              "dx": -0.11,
+              "dz": -0.04
+            },
+            {
+              "dx": -0.17,
+              "dz": -0.05
+            },
+            {
+              "dx": -0.23,
+              "dz": -0.07
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.262,
+          "bbox_norm": [
+            0.4164,
+            0.5418,
+            0.1206,
+            0.1203
+          ],
+          "z_m": 40.05,
+          "x_m": -3.64,
+          "v_rel": -25.0,
+          "v_lat": 14.04,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.0,
+          "traj_2s": [
+            {
+              "dx": 0.01,
+              "dz": -0.06
+            },
+            {
+              "dx": 0.03,
+              "dz": -0.12
+            },
+            {
+              "dx": 0.04,
+              "dz": -0.19
+            },
+            {
+              "dx": 0.06,
+              "dz": -0.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 21,
+      "timestamp_s": 17.129,
+      "tta_gt_s": 1.431,
+      "tta_pred_s": 3.27,
+      "min_depth_z_m": 13.56,
+      "max_closing_v_mps": 26.52,
+      "flow_divergence": 1.5589,
+      "risk_drivetwin": 0.0645,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_21.jpg",
+      "depth_url": "/api/demo-media/427/d_21.jpg",
+      "agents": [
+        {
+          "track_id": 8,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.368,
+          "bbox_norm": [
+            0.7825,
+            0.5666,
+            0.3344,
+            0.231
+          ],
+          "z_m": 25.35,
+          "x_m": 7.78,
+          "v_rel": 26.52,
+          "v_lat": -10.95,
+          "inv_ttc": 1.046,
+          "gatv2_ego_weight": 0.1606,
+          "traj_2s": [
+            {
+              "dx": -0.08,
+              "dz": -0.0
+            },
+            {
+              "dx": -0.17,
+              "dz": -0.0
+            },
+            {
+              "dx": -0.25,
+              "dz": -0.0
+            },
+            {
+              "dx": -0.34,
+              "dz": -0.0
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.793,
+          "bbox_norm": [
+            0.2791,
+            0.5663,
+            0.1932,
+            0.1741
+          ],
+          "z_m": 25.54,
+          "x_m": -6.13,
+          "v_rel": -19.38,
+          "v_lat": -5.74,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.1921,
+          "traj_2s": [
+            {
+              "dx": -0.1,
+              "dz": 0.01
+            },
+            {
+              "dx": -0.21,
+              "dz": 0.01
+            },
+            {
+              "dx": -0.31,
+              "dz": 0.02
+            },
+            {
+              "dx": -0.42,
+              "dz": 0.03
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.854,
+          "bbox_norm": [
+            0.0861,
+            0.5943,
+            0.1716,
+            0.1705
+          ],
+          "z_m": 13.56,
+          "x_m": -6.1,
+          "v_rel": 6.64,
+          "v_lat": 1.12,
+          "inv_ttc": 0.49,
+          "gatv2_ego_weight": 0.1904,
+          "traj_2s": [
+            {
+              "dx": -0.08,
+              "dz": 0.02
+            },
+            {
+              "dx": -0.16,
+              "dz": 0.04
+            },
+            {
+              "dx": -0.23,
+              "dz": 0.06
+            },
+            {
+              "dx": -0.31,
+              "dz": 0.08
+            }
+          ]
+        },
+        {
+          "track_id": 8,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.447,
+          "bbox_norm": [
+            0.745,
+            0.5392,
+            0.2645,
+            0.18
+          ],
+          "z_m": 27.04,
+          "x_m": 7.2,
+          "v_rel": 1.99,
+          "v_lat": 6.34,
+          "inv_ttc": 0.073,
+          "gatv2_ego_weight": 0.1751,
+          "traj_2s": [
+            {
+              "dx": 0.0,
+              "dz": -0.05
+            },
+            {
+              "dx": 0.0,
+              "dz": -0.11
+            },
+            {
+              "dx": 0.0,
+              "dz": -0.16
+            },
+            {
+              "dx": 0.01,
+              "dz": -0.22
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.31,
+          "bbox_norm": [
+            0.4239,
+            0.5345,
+            0.111,
+            0.1196
+          ],
+          "z_m": 42.63,
+          "x_m": -3.53,
+          "v_rel": -25.0,
+          "v_lat": 1.15,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.1596,
+          "traj_2s": [
+            {
+              "dx": 0.05,
+              "dz": -0.04
+            },
+            {
+              "dx": 0.1,
+              "dz": -0.07
+            },
+            {
+              "dx": 0.15,
+              "dz": -0.11
+            },
+            {
+              "dx": 0.2,
+              "dz": -0.15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 22,
+      "timestamp_s": 17.228,
+      "tta_gt_s": 1.332,
+      "tta_pred_s": 3.24,
+      "min_depth_z_m": 12.19,
+      "max_closing_v_mps": 35.0,
+      "flow_divergence": 1.6272,
+      "risk_drivetwin": 0.0733,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_22.jpg",
+      "depth_url": "/api/demo-media/427/d_22.jpg",
+      "agents": [
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.73,
+          "bbox_norm": [
+            0.2509,
+            0.557,
+            0.2491,
+            0.1928
+          ],
+          "z_m": 23.76,
+          "x_m": -6.43,
+          "v_rel": 17.97,
+          "v_lat": -3.04,
+          "inv_ttc": 0.756,
+          "gatv2_ego_weight": 0.1544,
+          "traj_2s": [
+            {
+              "dx": -0.08,
+              "dz": -0.01
+            },
+            {
+              "dx": -0.16,
+              "dz": -0.03
+            },
+            {
+              "dx": -0.24,
+              "dz": -0.04
+            },
+            {
+              "dx": -0.32,
+              "dz": -0.06
+            }
+          ]
+        },
+        {
+          "track_id": 8,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.44,
+          "bbox_norm": [
+            0.7661,
+            0.5366,
+            0.2821,
+            0.195
+          ],
+          "z_m": 21.87,
+          "x_m": 6.33,
+          "v_rel": 35.0,
+          "v_lat": -8.83,
+          "inv_ttc": 1.6,
+          "gatv2_ego_weight": 0.1226,
+          "traj_2s": [
+            {
+              "dx": -0.0,
+              "dz": -0.01
+            },
+            {
+              "dx": -0.0,
+              "dz": -0.01
+            },
+            {
+              "dx": -0.01,
+              "dz": -0.02
+            },
+            {
+              "dx": -0.01,
+              "dz": -0.03
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.794,
+          "bbox_norm": [
+            0.0733,
+            0.5933,
+            0.1458,
+            0.1796
+          ],
+          "z_m": 12.19,
+          "x_m": -5.65,
+          "v_rel": 13.85,
+          "v_lat": 4.52,
+          "inv_ttc": 1.136,
+          "gatv2_ego_weight": 0.1406,
+          "traj_2s": [
+            {
+              "dx": 0.03,
+              "dz": -0.02
+            },
+            {
+              "dx": 0.06,
+              "dz": -0.05
+            },
+            {
+              "dx": 0.1,
+              "dz": -0.07
+            },
+            {
+              "dx": 0.13,
+              "dz": -0.09
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.349,
+          "bbox_norm": [
+            0.4395,
+            0.5126,
+            0.1319,
+            0.1336
+          ],
+          "z_m": 39.37,
+          "x_m": -2.59,
+          "v_rel": 32.87,
+          "v_lat": 9.47,
+          "inv_ttc": 0.835,
+          "gatv2_ego_weight": 0.1794,
+          "traj_2s": [
+            {
+              "dx": -0.08,
+              "dz": 0.01
+            },
+            {
+              "dx": -0.17,
+              "dz": 0.02
+            },
+            {
+              "dx": -0.25,
+              "dz": 0.03
+            },
+            {
+              "dx": -0.33,
+              "dz": 0.04
+            }
+          ]
+        },
+        {
+          "track_id": 9,
+          "cls_name": "person",
+          "ui_group": "Pedestrian",
+          "color": "#FF3B30",
+          "conf": 0.389,
+          "bbox_norm": [
+            0.1446,
+            0.5058,
+            0.0296,
+            0.1165
+          ],
+          "z_m": 31.58,
+          "x_m": -12.2,
+          "v_rel": 0.0,
+          "v_lat": 0.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.1455,
+          "traj_2s": [
+            {
+              "dx": -0.04,
+              "dz": -0.06
+            },
+            {
+              "dx": -0.07,
+              "dz": -0.11
+            },
+            {
+              "dx": -0.11,
+              "dz": -0.17
+            },
+            {
+              "dx": -0.15,
+              "dz": -0.23
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.23,
+          "bbox_norm": [
+            0.5268,
+            0.4854,
+            0.0413,
+            0.0592
+          ],
+          "z_m": 75.0,
+          "x_m": 2.19,
+          "v_rel": -25.0,
+          "v_lat": 20.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.1548,
+          "traj_2s": [
+            {
+              "dx": 0.01,
+              "dz": -0.0
+            },
+            {
+              "dx": 0.03,
+              "dz": -0.0
+            },
+            {
+              "dx": 0.04,
+              "dz": -0.01
+            },
+            {
+              "dx": 0.05,
+              "dz": -0.01
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 23,
+      "timestamp_s": 17.327,
+      "tta_gt_s": 1.233,
+      "tta_pred_s": 3.19,
+      "min_depth_z_m": 12.03,
+      "max_closing_v_mps": 28.64,
+      "flow_divergence": 1.6567,
+      "risk_drivetwin": 0.0871,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_23.jpg",
+      "depth_url": "/api/demo-media/427/d_23.jpg",
+      "agents": [
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.781,
+          "bbox_norm": [
+            0.2437,
+            0.5508,
+            0.2577,
+            0.1995
+          ],
+          "z_m": 20.93,
+          "x_m": -5.83,
+          "v_rel": 28.64,
+          "v_lat": 6.11,
+          "inv_ttc": 1.369,
+          "gatv2_ego_weight": 0.1464,
+          "traj_2s": [
+            {
+              "dx": -0.07,
+              "dz": 0.01
+            },
+            {
+              "dx": -0.14,
+              "dz": 0.02
+            },
+            {
+              "dx": -0.21,
+              "dz": 0.04
+            },
+            {
+              "dx": -0.28,
+              "dz": 0.05
+            }
+          ]
+        },
+        {
+          "track_id": 8,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.548,
+          "bbox_norm": [
+            0.8019,
+            0.5346,
+            0.2763,
+            0.1971
+          ],
+          "z_m": 19.86,
+          "x_m": 6.52,
+          "v_rel": 20.33,
+          "v_lat": 1.93,
+          "inv_ttc": 1.024,
+          "gatv2_ego_weight": 0.132,
+          "traj_2s": [
+            {
+              "dx": -0.05,
+              "dz": 0.04
+            },
+            {
+              "dx": -0.1,
+              "dz": 0.07
+            },
+            {
+              "dx": -0.16,
+              "dz": 0.11
+            },
+            {
+              "dx": -0.21,
+              "dz": 0.14
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.729,
+          "bbox_norm": [
+            0.0549,
+            0.5954,
+            0.1091,
+            0.1667
+          ],
+          "z_m": 12.03,
+          "x_m": -5.82,
+          "v_rel": 1.62,
+          "v_lat": -1.68,
+          "inv_ttc": 0.135,
+          "gatv2_ego_weight": 0.1439,
+          "traj_2s": [
+            {
+              "dx": 0.0,
+              "dz": -0.02
+            },
+            {
+              "dx": 0.0,
+              "dz": -0.04
+            },
+            {
+              "dx": 0.0,
+              "dz": -0.07
+            },
+            {
+              "dx": 0.01,
+              "dz": -0.09
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.27,
+          "bbox_norm": [
+            0.4373,
+            0.5089,
+            0.1444,
+            0.1517
+          ],
+          "z_m": 37.29,
+          "x_m": -2.54,
+          "v_rel": 21.08,
+          "v_lat": 0.48,
+          "inv_ttc": 0.565,
+          "gatv2_ego_weight": 0.1777,
+          "traj_2s": [
+            {
+              "dx": -0.09,
+              "dz": 0.03
+            },
+            {
+              "dx": -0.18,
+              "dz": 0.07
+            },
+            {
+              "dx": -0.27,
+              "dz": 0.1
+            },
+            {
+              "dx": -0.36,
+              "dz": 0.14
+            }
+          ]
+        },
+        {
+          "track_id": 9,
+          "cls_name": "person",
+          "ui_group": "Pedestrian",
+          "color": "#FF3B30",
+          "conf": 0.418,
+          "bbox_norm": [
+            0.1357,
+            0.4959,
+            0.0332,
+            0.1166
+          ],
+          "z_m": 29.7,
+          "x_m": -11.76,
+          "v_rel": 19.0,
+          "v_lat": 4.46,
+          "inv_ttc": 0.639,
+          "gatv2_ego_weight": 0.1439,
+          "traj_2s": [
+            {
+              "dx": -0.06,
+              "dz": -0.01
+            },
+            {
+              "dx": -0.11,
+              "dz": -0.02
+            },
+            {
+              "dx": -0.17,
+              "dz": -0.04
+            },
+            {
+              "dx": -0.22,
+              "dz": -0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 24,
+      "timestamp_s": 17.393,
+      "tta_gt_s": 1.167,
+      "tta_pred_s": 2.8,
+      "min_depth_z_m": 11.55,
+      "max_closing_v_mps": 35.0,
+      "flow_divergence": 1.1297,
+      "risk_drivetwin": 0.1992,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_24.jpg",
+      "depth_url": "/api/demo-media/427/d_24.jpg",
+      "agents": [
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.707,
+          "bbox_norm": [
+            0.2302,
+            0.5545,
+            0.2779,
+            0.2098
+          ],
+          "z_m": 19.26,
+          "x_m": -5.65,
+          "v_rel": 25.21,
+          "v_lat": 2.73,
+          "inv_ttc": 1.309,
+          "gatv2_ego_weight": 0.1944,
+          "traj_2s": [
+            {
+              "dx": -0.08,
+              "dz": 0.01
+            },
+            {
+              "dx": -0.16,
+              "dz": 0.01
+            },
+            {
+              "dx": -0.23,
+              "dz": 0.02
+            },
+            {
+              "dx": -0.31,
+              "dz": 0.02
+            }
+          ]
+        },
+        {
+          "track_id": 8,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.548,
+          "bbox_norm": [
+            0.8411,
+            0.5531,
+            0.2575,
+            0.2463
+          ],
+          "z_m": 15.74,
+          "x_m": 5.84,
+          "v_rel": 35.0,
+          "v_lat": -10.3,
+          "inv_ttc": 2.223,
+          "gatv2_ego_weight": 0.2368,
+          "traj_2s": [
+            {
+              "dx": -0.1,
+              "dz": 0.03
+            },
+            {
+              "dx": -0.19,
+              "dz": 0.06
+            },
+            {
+              "dx": -0.29,
+              "dz": 0.09
+            },
+            {
+              "dx": -0.38,
+              "dz": 0.12
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.379,
+          "bbox_norm": [
+            0.4329,
+            0.521,
+            0.1525,
+            0.1927
+          ],
+          "z_m": 32.96,
+          "x_m": -2.41,
+          "v_rel": 35.0,
+          "v_lat": 2.06,
+          "inv_ttc": 1.062,
+          "gatv2_ego_weight": 0.2133,
+          "traj_2s": [
+            {
+              "dx": -0.09,
+              "dz": 0.03
+            },
+            {
+              "dx": -0.18,
+              "dz": 0.06
+            },
+            {
+              "dx": -0.26,
+              "dz": 0.09
+            },
+            {
+              "dx": -0.35,
+              "dz": 0.12
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.295,
+          "bbox_norm": [
+            0.042,
+            0.6132,
+            0.0832,
+            0.1355
+          ],
+          "z_m": 11.55,
+          "x_m": -5.75,
+          "v_rel": 7.32,
+          "v_lat": 1.08,
+          "inv_ttc": 0.634,
+          "gatv2_ego_weight": 0.2021,
+          "traj_2s": [
+            {
+              "dx": -0.08,
+              "dz": 0.0
+            },
+            {
+              "dx": -0.16,
+              "dz": 0.01
+            },
+            {
+              "dx": -0.24,
+              "dz": 0.01
+            },
+            {
+              "dx": -0.32,
+              "dz": 0.02
+            }
+          ]
+        },
+        {
+          "track_id": 9,
+          "cls_name": "person",
+          "ui_group": "Pedestrian",
+          "color": "#FF3B30",
+          "conf": 0.451,
+          "bbox_norm": [
+            0.1271,
+            0.4933,
+            0.0395,
+            0.1229
+          ],
+          "z_m": 28.11,
+          "x_m": -11.39,
+          "v_rel": 24.12,
+          "v_lat": 5.56,
+          "inv_ttc": 0.858,
+          "gatv2_ego_weight": 0.0,
+          "traj_2s": [
+            {
+              "dx": -0.02,
+              "dz": -0.01
+            },
+            {
+              "dx": -0.05,
+              "dz": -0.02
+            },
+            {
+              "dx": -0.07,
+              "dz": -0.03
+            },
+            {
+              "dx": -0.09,
+              "dz": -0.04
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 25,
+      "timestamp_s": 17.492,
+      "tta_gt_s": 1.068,
+      "tta_pred_s": 3.23,
+      "min_depth_z_m": 15.64,
+      "max_closing_v_mps": 25.03,
+      "flow_divergence": 1.8194,
+      "risk_drivetwin": 0.0781,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_25.jpg",
+      "depth_url": "/api/demo-media/427/d_25.jpg",
+      "agents": [
+        {
+          "track_id": 8,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.614,
+          "bbox_norm": [
+            0.8609,
+            0.565,
+            0.2677,
+            0.2419
+          ],
+          "z_m": 15.64,
+          "x_m": 6.13,
+          "v_rel": 1.09,
+          "v_lat": 2.99,
+          "inv_ttc": 0.07,
+          "gatv2_ego_weight": 0.1266,
+          "traj_2s": [
+            {
+              "dx": -0.05,
+              "dz": -0.02
+            },
+            {
+              "dx": -0.09,
+              "dz": -0.04
+            },
+            {
+              "dx": -0.14,
+              "dz": -0.06
+            },
+            {
+              "dx": -0.18,
+              "dz": -0.08
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.59,
+          "bbox_norm": [
+            0.2077,
+            0.5588,
+            0.2955,
+            0.2103
+          ],
+          "z_m": 18.26,
+          "x_m": -5.8,
+          "v_rel": 10.08,
+          "v_lat": -1.55,
+          "inv_ttc": 0.552,
+          "gatv2_ego_weight": 0.1171,
+          "traj_2s": [
+            {
+              "dx": -0.0,
+              "dz": 0.02
+            },
+            {
+              "dx": -0.0,
+              "dz": 0.03
+            },
+            {
+              "dx": -0.01,
+              "dz": 0.05
+            },
+            {
+              "dx": -0.01,
+              "dz": 0.07
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.221,
+          "bbox_norm": [
+            0.4337,
+            0.5479,
+            0.1831,
+            0.1901
+          ],
+          "z_m": 30.49,
+          "x_m": -2.2,
+          "v_rel": 25.03,
+          "v_lat": 2.11,
+          "inv_ttc": 0.821,
+          "gatv2_ego_weight": 0.1477,
+          "traj_2s": [
+            {
+              "dx": -0.06,
+              "dz": 0.02
+            },
+            {
+              "dx": -0.13,
+              "dz": 0.04
+            },
+            {
+              "dx": -0.19,
+              "dz": 0.05
+            },
+            {
+              "dx": -0.25,
+              "dz": 0.07
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.259,
+          "bbox_norm": [
+            0.5431,
+            0.4802,
+            0.0623,
+            0.0632
+          ],
+          "z_m": 74.04,
+          "x_m": 3.47,
+          "v_rel": -25.0,
+          "v_lat": 20.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.1178,
+          "traj_2s": [
+            {
+              "dx": 0.04,
+              "dz": -0.07
+            },
+            {
+              "dx": 0.08,
+              "dz": -0.14
+            },
+            {
+              "dx": 0.12,
+              "dz": -0.22
+            },
+            {
+              "dx": 0.15,
+              "dz": -0.29
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.223,
+          "bbox_norm": [
+            0.5386,
+            0.4895,
+            0.0646,
+            0.0586
+          ],
+          "z_m": 69.19,
+          "x_m": 2.9,
+          "v_rel": -25.0,
+          "v_lat": 20.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.132,
+          "traj_2s": [
+            {
+              "dx": 0.04,
+              "dz": -0.0
+            },
+            {
+              "dx": 0.07,
+              "dz": -0.0
+            },
+            {
+              "dx": 0.11,
+              "dz": -0.0
+            },
+            {
+              "dx": 0.15,
+              "dz": -0.0
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.228,
+          "bbox_norm": [
+            0.5468,
+            0.486,
+            0.0504,
+            0.0565
+          ],
+          "z_m": 71.73,
+          "x_m": 3.65,
+          "v_rel": -25.0,
+          "v_lat": 20.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.1301,
+          "traj_2s": [
+            {
+              "dx": 0.04,
+              "dz": -0.01
+            },
+            {
+              "dx": 0.08,
+              "dz": -0.01
+            },
+            {
+              "dx": 0.12,
+              "dz": -0.02
+            },
+            {
+              "dx": 0.17,
+              "dz": -0.03
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 26,
+      "timestamp_s": 17.591,
+      "tta_gt_s": 0.969,
+      "tta_pred_s": 3.07,
+      "min_depth_z_m": 13.93,
+      "max_closing_v_mps": 25.43,
+      "flow_divergence": 1.7002,
+      "risk_drivetwin": 0.1217,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_26.jpg",
+      "depth_url": "/api/demo-media/427/d_26.jpg",
+      "agents": [
+        {
+          "track_id": 8,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.694,
+          "bbox_norm": [
+            0.8486,
+            0.574,
+            0.3011,
+            0.2463
+          ],
+          "z_m": 13.93,
+          "x_m": 5.28,
+          "v_rel": 17.23,
+          "v_lat": -8.63,
+          "inv_ttc": 1.237,
+          "gatv2_ego_weight": 0.1935,
+          "traj_2s": [
+            {
+              "dx": -0.09,
+              "dz": 0.02
+            },
+            {
+              "dx": -0.19,
+              "dz": 0.04
+            },
+            {
+              "dx": -0.28,
+              "dz": 0.05
+            },
+            {
+              "dx": -0.37,
+              "dz": 0.07
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.638,
+          "bbox_norm": [
+            0.1761,
+            0.5674,
+            0.3241,
+            0.2079
+          ],
+          "z_m": 15.75,
+          "x_m": -5.54,
+          "v_rel": 25.43,
+          "v_lat": 2.61,
+          "inv_ttc": 1.615,
+          "gatv2_ego_weight": 0.1552,
+          "traj_2s": [
+            {
+              "dx": -0.06,
+              "dz": 0.02
+            },
+            {
+              "dx": -0.12,
+              "dz": 0.04
+            },
+            {
+              "dx": -0.17,
+              "dz": 0.06
+            },
+            {
+              "dx": -0.23,
+              "dz": 0.08
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.235,
+          "bbox_norm": [
+            0.4155,
+            0.5406,
+            0.1873,
+            0.1906
+          ],
+          "z_m": 29.53,
+          "x_m": -2.71,
+          "v_rel": 9.7,
+          "v_lat": -5.21,
+          "inv_ttc": 0.328,
+          "gatv2_ego_weight": 0.1582,
+          "traj_2s": [
+            {
+              "dx": -0.02,
+              "dz": -0.03
+            },
+            {
+              "dx": -0.04,
+              "dz": -0.06
+            },
+            {
+              "dx": -0.06,
+              "dz": -0.08
+            },
+            {
+              "dx": -0.07,
+              "dz": -0.11
+            }
+          ]
+        },
+        {
+          "track_id": 10,
+          "cls_name": "person",
+          "ui_group": "Pedestrian",
+          "color": "#FF3B30",
+          "conf": 0.379,
+          "bbox_norm": [
+            0.0877,
+            0.4995,
+            0.0342,
+            0.1176
+          ],
+          "z_m": 27.21,
+          "x_m": -12.19,
+          "v_rel": 0.0,
+          "v_lat": 0.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.2051,
+          "traj_2s": [
+            {
+              "dx": -0.06,
+              "dz": -0.09
+            },
+            {
+              "dx": -0.11,
+              "dz": -0.17
+            },
+            {
+              "dx": -0.17,
+              "dz": -0.26
+            },
+            {
+              "dx": -0.22,
+              "dz": -0.34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 27,
+      "timestamp_s": 17.69,
+      "tta_gt_s": 0.87,
+      "tta_pred_s": 3.01,
+      "min_depth_z_m": 13.94,
+      "max_closing_v_mps": -0.14,
+      "flow_divergence": 1.6573,
+      "risk_drivetwin": 0.1401,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_27.jpg",
+      "depth_url": "/api/demo-media/427/d_27.jpg",
+      "agents": [
+        {
+          "track_id": 8,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.691,
+          "bbox_norm": [
+            0.8558,
+            0.5798,
+            0.2857,
+            0.2489
+          ],
+          "z_m": 13.94,
+          "x_m": 5.39,
+          "v_rel": -0.14,
+          "v_lat": 1.15,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.1773,
+          "traj_2s": [
+            {
+              "dx": -0.0,
+              "dz": 0.04
+            },
+            {
+              "dx": -0.01,
+              "dz": 0.08
+            },
+            {
+              "dx": -0.01,
+              "dz": 0.11
+            },
+            {
+              "dx": -0.01,
+              "dz": 0.15
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.509,
+          "bbox_norm": [
+            0.3991,
+            0.5444,
+            0.2107,
+            0.2162
+          ],
+          "z_m": 34.25,
+          "x_m": -3.75,
+          "v_rel": -25.0,
+          "v_lat": -10.53,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.1979,
+          "traj_2s": [
+            {
+              "dx": 0.01,
+              "dz": -0.02
+            },
+            {
+              "dx": 0.01,
+              "dz": -0.04
+            },
+            {
+              "dx": 0.02,
+              "dz": -0.06
+            },
+            {
+              "dx": 0.03,
+              "dz": -0.07
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.508,
+          "bbox_norm": [
+            0.15,
+            0.5607,
+            0.2057,
+            0.1932
+          ],
+          "z_m": 16.72,
+          "x_m": -6.36,
+          "v_rel": -9.82,
+          "v_lat": -8.25,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.2839,
+          "traj_2s": [
+            {
+              "dx": -0.11,
+              "dz": 0.07
+            },
+            {
+              "dx": -0.23,
+              "dz": 0.15
+            },
+            {
+              "dx": -0.34,
+              "dz": 0.22
+            },
+            {
+              "dx": -0.46,
+              "dz": 0.3
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.334,
+          "bbox_norm": [
+            0.1865,
+            0.5748,
+            0.2524,
+            0.1759
+          ],
+          "z_m": 17.25,
+          "x_m": -5.88,
+          "v_rel": -15.23,
+          "v_lat": -3.38,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.1993,
+          "traj_2s": [
+            {
+              "dx": 0.06,
+              "dz": -0.03
+            },
+            {
+              "dx": 0.12,
+              "dz": -0.06
+            },
+            {
+              "dx": 0.17,
+              "dz": -0.08
+            },
+            {
+              "dx": 0.23,
+              "dz": -0.11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 28,
+      "timestamp_s": 17.756,
+      "tta_gt_s": 0.804,
+      "tta_pred_s": 2.98,
+      "min_depth_z_m": 12.07,
+      "max_closing_v_mps": 35.0,
+      "flow_divergence": 1.4369,
+      "risk_drivetwin": 0.1474,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_28.jpg",
+      "depth_url": "/api/demo-media/427/d_28.jpg",
+      "agents": [
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.626,
+          "bbox_norm": [
+            0.1421,
+            0.5805,
+            0.2835,
+            0.2159
+          ],
+          "z_m": 13.21,
+          "x_m": -5.14,
+          "v_rel": 35.0,
+          "v_lat": 18.49,
+          "inv_ttc": 2.649,
+          "gatv2_ego_weight": 0.1246,
+          "traj_2s": [
+            {
+              "dx": -0.04,
+              "dz": 0.0
+            },
+            {
+              "dx": -0.08,
+              "dz": 0.01
+            },
+            {
+              "dx": -0.12,
+              "dz": 0.01
+            },
+            {
+              "dx": -0.16,
+              "dz": 0.01
+            }
+          ]
+        },
+        {
+          "track_id": 8,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.529,
+          "bbox_norm": [
+            0.8599,
+            0.5842,
+            0.278,
+            0.2497
+          ],
+          "z_m": 12.07,
+          "x_m": 4.72,
+          "v_rel": 28.46,
+          "v_lat": -10.19,
+          "inv_ttc": 2.358,
+          "gatv2_ego_weight": 0.156,
+          "traj_2s": [
+            {
+              "dx": -0.09,
+              "dz": 0.01
+            },
+            {
+              "dx": -0.17,
+              "dz": 0.03
+            },
+            {
+              "dx": -0.26,
+              "dz": 0.04
+            },
+            {
+              "dx": -0.35,
+              "dz": 0.06
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.43,
+          "bbox_norm": [
+            0.3896,
+            0.5449,
+            0.2365,
+            0.2164
+          ],
+          "z_m": 28.82,
+          "x_m": -3.46,
+          "v_rel": 35.0,
+          "v_lat": 4.49,
+          "inv_ttc": 1.214,
+          "gatv2_ego_weight": 0.1219,
+          "traj_2s": [
+            {
+              "dx": -0.04,
+              "dz": -0.0
+            },
+            {
+              "dx": -0.08,
+              "dz": -0.0
+            },
+            {
+              "dx": -0.12,
+              "dz": -0.01
+            },
+            {
+              "dx": -0.15,
+              "dz": -0.01
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.268,
+          "bbox_norm": [
+            0.529,
+            0.5065,
+            0.0466,
+            0.0598
+          ],
+          "z_m": 69.75,
+          "x_m": 2.2,
+          "v_rel": -25.0,
+          "v_lat": 20.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.214,
+          "traj_2s": [
+            {
+              "dx": -0.09,
+              "dz": 0.06
+            },
+            {
+              "dx": -0.18,
+              "dz": 0.12
+            },
+            {
+              "dx": -0.27,
+              "dz": 0.18
+            },
+            {
+              "dx": -0.36,
+              "dz": 0.24
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.224,
+          "bbox_norm": [
+            0.5803,
+            0.4857,
+            0.0443,
+            0.0462
+          ],
+          "z_m": 75.0,
+          "x_m": 6.55,
+          "v_rel": -25.0,
+          "v_lat": 20.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.146,
+          "traj_2s": [
+            {
+              "dx": -0.06,
+              "dz": -0.03
+            },
+            {
+              "dx": -0.11,
+              "dz": -0.06
+            },
+            {
+              "dx": -0.17,
+              "dz": -0.09
+            },
+            {
+              "dx": -0.23,
+              "dz": -0.12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 29,
+      "timestamp_s": 17.855,
+      "tta_gt_s": 0.705,
+      "tta_pred_s": 3.24,
+      "min_depth_z_m": 12.91,
+      "max_closing_v_mps": 35.0,
+      "flow_divergence": 1.8782,
+      "risk_drivetwin": 0.0732,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_29.jpg",
+      "depth_url": "/api/demo-media/427/d_29.jpg",
+      "agents": [
+        {
+          "track_id": 8,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.467,
+          "bbox_norm": [
+            0.8645,
+            0.5888,
+            0.2688,
+            0.2589
+          ],
+          "z_m": 13.16,
+          "x_m": 5.22,
+          "v_rel": -11.07,
+          "v_lat": 5.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.1638,
+          "traj_2s": [
+            {
+              "dx": 0.01,
+              "dz": 0.02
+            },
+            {
+              "dx": 0.02,
+              "dz": 0.05
+            },
+            {
+              "dx": 0.03,
+              "dz": 0.07
+            },
+            {
+              "dx": 0.05,
+              "dz": 0.1
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.504,
+          "bbox_norm": [
+            0.1249,
+            0.5858,
+            0.2484,
+            0.2133
+          ],
+          "z_m": 12.91,
+          "x_m": -5.26,
+          "v_rel": 3.12,
+          "v_lat": -1.23,
+          "inv_ttc": 0.242,
+          "gatv2_ego_weight": 0.2176,
+          "traj_2s": [
+            {
+              "dx": -0.02,
+              "dz": -0.06
+            },
+            {
+              "dx": -0.04,
+              "dz": -0.13
+            },
+            {
+              "dx": -0.05,
+              "dz": -0.19
+            },
+            {
+              "dx": -0.07,
+              "dz": -0.25
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.336,
+          "bbox_norm": [
+            0.3563,
+            0.5427,
+            0.2186,
+            0.1959
+          ],
+          "z_m": 30.02,
+          "x_m": -4.69,
+          "v_rel": -12.16,
+          "v_lat": -12.42,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.1473,
+          "traj_2s": [
+            {
+              "dx": 0.04,
+              "dz": -0.02
+            },
+            {
+              "dx": 0.07,
+              "dz": -0.03
+            },
+            {
+              "dx": 0.11,
+              "dz": -0.05
+            },
+            {
+              "dx": 0.15,
+              "dz": -0.06
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.304,
+          "bbox_norm": [
+            0.5055,
+            0.5075,
+            0.0451,
+            0.0603
+          ],
+          "z_m": 73.95,
+          "x_m": 0.45,
+          "v_rel": -25.0,
+          "v_lat": -17.71,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.1601,
+          "traj_2s": [
+            {
+              "dx": 0.02,
+              "dz": 0.01
+            },
+            {
+              "dx": 0.03,
+              "dz": 0.01
+            },
+            {
+              "dx": 0.05,
+              "dz": 0.02
+            },
+            {
+              "dx": 0.07,
+              "dz": 0.02
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.238,
+          "bbox_norm": [
+            0.4828,
+            0.5093,
+            0.0362,
+            0.0651
+          ],
+          "z_m": 52.35,
+          "x_m": -0.98,
+          "v_rel": 35.0,
+          "v_lat": -20.0,
+          "inv_ttc": 0.669,
+          "gatv2_ego_weight": 0.1733,
+          "traj_2s": [
+            {
+              "dx": 0.05,
+              "dz": 0.02
+            },
+            {
+              "dx": 0.1,
+              "dz": 0.04
+            },
+            {
+              "dx": 0.15,
+              "dz": 0.06
+            },
+            {
+              "dx": 0.2,
+              "dz": 0.08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 30,
+      "timestamp_s": 17.954,
+      "tta_gt_s": 0.606,
+      "tta_pred_s": 3.14,
+      "min_depth_z_m": 9.37,
+      "max_closing_v_mps": 35.0,
+      "flow_divergence": 2.1023,
+      "risk_drivetwin": 0.1041,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_30.jpg",
+      "depth_url": "/api/demo-media/427/d_30.jpg",
+      "agents": [
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.749,
+          "bbox_norm": [
+            0.3405,
+            0.5413,
+            0.2572,
+            0.2192
+          ],
+          "z_m": 25.2,
+          "x_m": -4.37,
+          "v_rel": 35.0,
+          "v_lat": 3.2,
+          "inv_ttc": 1.389,
+          "gatv2_ego_weight": 0.2672,
+          "traj_2s": [
+            {
+              "dx": -0.06,
+              "dz": 0.02
+            },
+            {
+              "dx": -0.11,
+              "dz": 0.04
+            },
+            {
+              "dx": -0.17,
+              "dz": 0.06
+            },
+            {
+              "dx": -0.23,
+              "dz": 0.09
+            }
+          ]
+        },
+        {
+          "track_id": 8,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.228,
+          "bbox_norm": [
+            0.904,
+            0.6008,
+            0.1901,
+            0.29
+          ],
+          "z_m": 9.37,
+          "x_m": 4.12,
+          "v_rel": 35.0,
+          "v_lat": -11.1,
+          "inv_ttc": 3.734,
+          "gatv2_ego_weight": 0.2785,
+          "traj_2s": [
+            {
+              "dx": -0.03,
+              "dz": 0.03
+            },
+            {
+              "dx": -0.06,
+              "dz": 0.07
+            },
+            {
+              "dx": -0.08,
+              "dz": 0.1
+            },
+            {
+              "dx": -0.11,
+              "dz": 0.13
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.246,
+          "bbox_norm": [
+            0.497,
+            0.5089,
+            0.048,
+            0.0638
+          ],
+          "z_m": 71.11,
+          "x_m": -0.23,
+          "v_rel": 28.72,
+          "v_lat": -6.87,
+          "inv_ttc": 0.404,
+          "gatv2_ego_weight": 0.2714,
+          "traj_2s": [
+            {
+              "dx": -0.01,
+              "dz": -0.04
+            },
+            {
+              "dx": -0.02,
+              "dz": -0.08
+            },
+            {
+              "dx": -0.03,
+              "dz": -0.12
+            },
+            {
+              "dx": -0.04,
+              "dz": -0.15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_idx": 31,
+      "timestamp_s": 18.053,
+      "tta_gt_s": 0.507,
+      "tta_pred_s": 3.28,
+      "min_depth_z_m": 12.35,
+      "max_closing_v_mps": 35.0,
+      "flow_divergence": 1.692,
+      "risk_drivetwin": 0.0624,
+      "mps_fps": 11.1,
+      "mps_latency_ms": 89.69,
+      "raw_url": "/api/demo-media/427/f_31.jpg",
+      "depth_url": "/api/demo-media/427/d_31.jpg",
+      "agents": [
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.639,
+          "bbox_norm": [
+            0.3201,
+            0.5427,
+            0.2878,
+            0.2143
+          ],
+          "z_m": 25.92,
+          "x_m": -5.07,
+          "v_rel": -7.27,
+          "v_lat": -7.06,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.2202,
+          "traj_2s": [
+            {
+              "dx": -0.04,
+              "dz": -0.06
+            },
+            {
+              "dx": -0.07,
+              "dz": -0.13
+            },
+            {
+              "dx": -0.11,
+              "dz": -0.19
+            },
+            {
+              "dx": -0.14,
+              "dz": -0.26
+            }
+          ]
+        },
+        {
+          "track_id": 8,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.458,
+          "bbox_norm": [
+            0.8986,
+            0.5818,
+            0.2018,
+            0.2478
+          ],
+          "z_m": 12.72,
+          "x_m": 5.51,
+          "v_rel": -25.0,
+          "v_lat": 14.1,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.1614,
+          "traj_2s": [
+            {
+              "dx": 0.06,
+              "dz": -0.05
+            },
+            {
+              "dx": 0.12,
+              "dz": -0.1
+            },
+            {
+              "dx": 0.18,
+              "dz": -0.14
+            },
+            {
+              "dx": 0.24,
+              "dz": -0.19
+            }
+          ]
+        },
+        {
+          "track_id": 11,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.221,
+          "bbox_norm": [
+            0.0641,
+            0.608,
+            0.1275,
+            0.1885
+          ],
+          "z_m": 12.35,
+          "x_m": -5.85,
+          "v_rel": 0.0,
+          "v_lat": 0.0,
+          "inv_ttc": 0.0,
+          "gatv2_ego_weight": 0.26,
+          "traj_2s": [
+            {
+              "dx": 0.01,
+              "dz": -0.04
+            },
+            {
+              "dx": 0.02,
+              "dz": -0.09
+            },
+            {
+              "dx": 0.04,
+              "dz": -0.13
+            },
+            {
+              "dx": 0.05,
+              "dz": -0.17
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.3,
+          "bbox_norm": [
+            0.4784,
+            0.5131,
+            0.0689,
+            0.074
+          ],
+          "z_m": 64.51,
+          "x_m": -1.52,
+          "v_rel": 35.0,
+          "v_lat": -12.96,
+          "inv_ttc": 0.543,
+          "gatv2_ego_weight": 0.1929,
+          "traj_2s": [
+            {
+              "dx": 0.09,
+              "dz": -0.05
+            },
+            {
+              "dx": 0.18,
+              "dz": -0.11
+            },
+            {
+              "dx": 0.27,
+              "dz": -0.16
+            },
+            {
+              "dx": 0.36,
+              "dz": -0.21
+            }
+          ]
+        },
+        {
+          "track_id": 7,
+          "cls_name": "car",
+          "ui_group": "Car/SUV",
+          "color": "#007AFF",
+          "conf": 0.35,
+          "bbox_norm": [
+            0.4848,
+            0.511,
+            0.0528,
+            0.0652
+          ],
+          "z_m": 65.39,
+          "x_m": -1.08,
+          "v_rel": 35.0,
+          "v_lat": -8.57,
+          "inv_ttc": 0.535,
+          "gatv2_ego_weight": 0.0,
+          "traj_2s": [
+            {
+              "dx": 0.02,
+              "dz": -0.05
+            },
+            {
+              "dx": 0.05,
+              "dz": -0.11
+            },
+            {
+              "dx": 0.07,
+              "dz": -0.16
+            },
+            {
+              "dx": 0.1,
+              "dz": -0.21
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

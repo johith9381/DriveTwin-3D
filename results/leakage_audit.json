@@ -1,0 +1,30 @@
+{
+  "n_unique_videos": 1500,
+  "n_folds": 5,
+  "zero_overlap_verified": true,
+  "max_kl_divergence": 0.011979,
+  "kl_threshold_passed": true,
+  "pos_duration_mean_s": 38.377,
+  "neg_duration_mean_s": 37.105,
+  "causal_boundary_checks": {
+    "500ms": {
+      "n_sequences": 1500,
+      "min_cutoff_margin_s": 0.499998,
+      "violations_beyond_event": 0,
+      "violations_beyond_delta_tte": 0
+    },
+    "1000ms": {
+      "n_sequences": 1500,
+      "min_cutoff_margin_s": 0.999998,
+      "violations_beyond_event": 0,
+      "violations_beyond_delta_tte": 0
+    },
+    "1500ms": {
+      "n_sequences": 1500,
+      "min_cutoff_margin_s": 1.499998,
+      "violations_beyond_event": 0,
+      "violations_beyond_delta_tte": 0
+    }
+  },
+  "fold_splits_manifest_sha256": "879f3daba1549da3a9e5ef509b469c9cb0f177b50c31647d29dc266ed4a34241"
+}
